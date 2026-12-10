@@ -2,7 +2,6 @@
 
 A reproducible Streamlit data product for county public health analysts to investigate age-adjusted coronary heart disease (CHD) prevalence, compare geographically validated regression models, and explore similar county health profiles. This extends the midterm heart-disease dashboard to a continuous outcome and a documented public dataset.
 
-![Model validation from the student's local run](evidence/08_model_metrics.png)
 
 ## Key findings from the documented local run
 

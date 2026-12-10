@@ -84,6 +84,3 @@ Source: [CDC PLACES County Data, 2025 release](https://data.cdc.gov/d/swc5-untb)
 
 CDC estimates may share statistical inputs; high R² does not show individual risk, causality or future-year prediction. County averages are unweighted. Geographic dependence, omitted variables and CDC estimation uncertainty may affect results. Clusters are descriptive, not clinically validated risk categories.
 
-## Before submission
-
-The packaged source matches the corrected analysis used in the documented local run. The official CSV and executed notebook are not supplied in this archive; copy the local CSV and execute the notebook. Record data provenance, compare the outputs to the documented run, finish the personal contribution and verification sections of the disclosure, and fill the author/course/date and repository URL in the report. Follow course AI-use policies. See [submission checklist](SUBMISSION_CHECKLIST.md) and [test notes](TEST_NOTES.md).

@@ -1,9 +1,9 @@
 # County Heart Health Explorer
 ## County-Level Coronary Heart Disease Prevalence Analysis
 
-**Author:** Jinxiang [complete name]  
-**Course:** [confirm course]  
-**Date:** [submission date]
+**Author:** Jinxiang Xiong 
+**Course:** Cmse 830  
+
 
 ### Abstract
 This project extends a midterm individual-level heart disease classification dashboard into a county-level public health data product. Using the CDC PLACES 2025 release, the analysis examines five age-adjusted health indicators associated with coronary heart disease (CHD) prevalence across 2,956 counties and county equivalents. Ridge regression selected through state-grouped cross-validation achieved a held-out MAE of 0.1911 percentage points and R² of 0.9248. Smoking had the strongest marginal correlation with CHD (r = 0.921) and the highest held-out permutation importance. PCA and exploratory K-means identified two contrasting health profiles. The Streamlit application supports county comparisons, data quality review, and model evaluation. Findings concern same-year county-level modeled estimates, not individual disease risk or causal effects.

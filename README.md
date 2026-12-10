@@ -11,7 +11,6 @@ A reproducible Streamlit data product for county public health analysts to inves
 - Smoking has the strongest marginal CHD correlation (r = 0.921) and highest held-out permutation importance.
 - PCA retains 88.83% of standardized predictor variance in two components. Exploratory K-means selects k=2; mean CHD is 5.50% versus 6.75% across clusters.
 
-These findings are transcribed from the student's local run; see [execution evidence](evidence/README.md) and [final report](FINAL_REPORT.md). They are same-year county-level associations between CDC model-based estimates, not causal effects or individual clinical predictions.
 
 ## Quick start
 

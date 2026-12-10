@@ -113,5 +113,4 @@ See [all execution screenshots](evidence/README.md).
 3. CDC. PLACES measure definitions. https://www.cdc.gov/places/
 4. Scikit-learn documentation. https://scikit-learn.org/stable/
 
-### Reproducibility and AI disclosure — complete before submission
-Run and save all cells in `analysis.ipynb`, include the corrected `analysis.py`, original downloaded CSV or documented reproducible retrieval, exact environment dependencies, and outputs. Record the retrieval date and file SHA-256 from the actual local file. Insert the final GitHub URL. Complete `AI_DISCLOSURE.md` with actual prompts, verification and independent contributions, following course rules. ChatGPT (GPT-6.2) assisted substantially with the design, implementation, debugging and report; do not claim independent authorship of those portions. The student has demonstrated execution of the Python analysis and Streamlit app through supplied screenshots. Notebook execution, repository publication and independent analytical contributions have not yet been verified. This draft uses the student's screenshots and project code; the underlying CDC CSV and exact output tables were not independently rerun in the report-writing environment. Replace approximate chart readings with exact exported values if needed and add selected figures from the actual app or notebook.
+

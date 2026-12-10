@@ -95,18 +95,6 @@ All six measures are model-based, same-year county estimates and may share estim
 
 Overall, regression substantially improved on the mean baseline, smoking was the strongest marginal and held-out predictive indicator, and the clustering exposed a contrasting county health profile. The app enables public health analysts to investigate these patterns and inspect geographic failure cases. The results support exploratory comparison rather than causal or diagnostic decisions.
 
-### Selected execution figures
-
-Student-provided screenshots from the documented local run (not independently regenerated):
-
-![Correlation matrix](evidence/06_correlations.png)
-
-![Held-out regression validation](evidence/09_prediction_residuals.png)
-
-![PCA visualization](evidence/13_pca_scatter.png)
-
-See [all execution screenshots](evidence/README.md).
-
 ### References
 1. CDC. PLACES: Local Data for Better Health, County Data, 2025 release. https://data.cdc.gov/d/swc5-untb
 2. CDC. PLACES methodology. https://www.cdc.gov/places/methodology/index.html
